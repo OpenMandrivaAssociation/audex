@@ -58,3 +58,4 @@ Some features are:
 %{_datadir}/icons/hicolor/scalable/apps/org.kde.audex.svg
 %{_datadir}/metainfo/org.kde.audex.appdata.xml
 %{_datadir}/solid/actions/audex-rip-audiocd.desktop
+%{_datadir}/config.kcfg/audex.kcfg
