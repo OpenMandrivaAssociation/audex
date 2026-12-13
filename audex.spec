@@ -8,6 +8,7 @@ URL:		https://invent.kde.org/multimedia/audex
 Source0:	https://download.kde.org/stable/release-service/%{version}/src/audex-%{version}.tar.xz
 BuildSystem:	cmake
 BuildOption:	-DKDE_INSTALL_USE_QT_SYS_PATHS:BOOL=ON
+BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(KCddb6)
 BuildRequires:	cmake(KF6ColorScheme)
 BuildRequires:	cmake(KF6Completion)
